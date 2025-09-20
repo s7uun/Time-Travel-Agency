@@ -1,0 +1,417 @@
+body {
+    background-color: #1a1a2e; /* خلفية داكنة */
+    color: #e0e0e0;
+    font-family: 'Arial', sans-serif;
+    direction: rtl;
+    text-align: right;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Orbitron', sans-serif;
+    color: #00bcd4; /* أزرق نيون */
+}
+
+.bg-dark {
+    background-color: #0f0f1a !important; /* أغمق قليلاً للرأس والتذييل */
+}
+
+.logo a {
+    font-family: 'Orbitron', sans-serif;
+    color: #e0e0e0;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.logo a:hover {
+    color: #00bcd4; /* أزرق نيون عند التحويم */
+}
+
+.nav-link {
+    color: #e0e0e0 !important;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #00bcd4 !important; /* أزرق نيون عند التحويم */
+}
+
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+    filter: brightness(0.6); /* لجعل النص أكثر وضوحاً */
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+    bottom: 20%;
+}
+
+.carousel-caption h5 {
+    font-size: 2.5rem;
+    color: #00bcd4; /* أزرق نيون */
+    text-shadow: 0 0 10px #00bcd4;
+}
+
+.carousel-caption p {
+    font-size: 1.2rem;
+    color: #e0e0e0;
+}
+
+#about, #offers {
+    padding: 80px 0;
+}
+
+#about h2, #offers h3 {
+    font-family: 'Orbitron', sans-serif;
+    color: #00bcd4; /* أزرق نيون */
+    text-shadow: 0 0 5px #00bcd4;
+}
+
+.btn-primary {
+    background-color: #00bcd4;
+    border-color: #00bcd4;
+    color: #1a1a2e;
+    font-family: 'Orbitron', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #00a0b0;
+    border-color: #00a0b0;
+    box-shadow: 0 0 15px #00bcd4;
+}
+
+.social-icons a {
+    color: #e0e0e0;
+    font-size: 1.8rem;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #00bcd4 !important; /* أزرق نيون عند التحويم */
+}
+
+footer {
+    border-top: 1px solid #333;
+}
+
+
+
+/* Destinations Page Styling */
+#destinations .card {
+    border: 1px solid #00bcd4; /* Neon blue border */
+    box-shadow: 0 0 10px rgba(0, 188, 212, 0.5); /* Neon glow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#destinations .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 188, 212, 0.8);
+}
+
+#destinations .card-img-top {
+    height: 200px;
+    object-fit: cover;
+    filter: brightness(0.7);
+}
+
+#destinations .card-title {
+    color: #00bcd4;
+}
+
+#destinations .card-text {
+    color: #c0c0c0;
+}
+
+/* Modal Styling */
+.modal-content {
+    background-color: #1a1a2e;
+    border: 1px solid #00bcd4;
+    box-shadow: 0 0 20px rgba(0, 188, 212, 0.7);
+}
+
+.modal-header {
+    border-bottom: 1px solid #00bcd4;
+}
+
+.modal-title {
+    color: #00bcd4;
+}
+
+.btn-close-white {
+    filter: invert(1) brightness(2);
+}
+
+.modal-body img {
+    border: 1px solid #00bcd4;
+    border-radius: 5px;
+}
+
+.modal-footer {
+    border-top: 1px solid #00bcd4;
+}
+
+
+
+/* Auth Forms Styling */
+#auth-forms .card {
+    border: 1px solid #00bcd4;
+    box-shadow: 0 0 15px rgba(0, 188, 212, 0.6);
+}
+
+#auth-forms .card-header {
+    background-color: #0f0f1a;
+    border-bottom: 1px solid #00bcd4;
+    color: #00bcd4;
+}
+
+#auth-forms .form-label {
+    color: #e0e0e0;
+}
+
+#auth-forms .form-control {
+    background-color: #2a2a4a;
+    border: 1px solid #00bcd4;
+    color: #e0e0e0;
+}
+
+#auth-forms .form-control:focus {
+    background-color: #3a3a5a;
+    border-color: #00e5ff;
+    box-shadow: 0 0 0 0.25rem rgba(0, 229, 255, 0.25);
+}
+
+#auth-forms .invalid-feedback {
+    color: #ff4d4d; /* Neon red for errors */
+}
+
+#auth-forms hr {
+    border-top: 1px solid #00bcd4;
+}
+
+
+
+/* Contact Form Styling */
+#contact-us .card {
+    border: 1px solid #00bcd4;
+    box-shadow: 0 0 15px rgba(0, 188, 212, 0.6);
+}
+
+#contact-us .card-header {
+    background-color: #0f0f1a;
+    border-bottom: 1px solid #00bcd4;
+    color: #00bcd4;
+}
+
+#contact-us .form-label {
+    color: #e0e0e0;
+}
+
+#contact-us .form-control {
+    background-color: #2a2a4a;
+    border: 1px solid #00bcd4;
+    color: #e0e0e0;
+}
+
+#contact-us .form-control:focus {
+    background-color: #3a3a5a;
+    border-color: #00e5ff;
+    box-shadow: 0 0 0 0.25rem rgba(0, 229, 255, 0.25);
+}
+
+#contact-us .invalid-feedback {
+    color: #ff4d4d; /* Neon red for errors */
+}
+
+#contact-us .card-footer {
+    border-top: 1px solid #00bcd4;
+}
+
+
+
+/* Responsive Design with Media Queries */
+
+/* Small devices (landscape phones, 576px and up) */
+@media (max-width: 576px) {
+    .carousel-caption h5 {
+        font-size: 1.5rem;
+    }
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+    .logo a {
+        font-size: 1.2rem !important;
+    }
+    .nav-link {
+        padding: 0.5rem 0.5rem;
+    }
+    #about h2, #offers h3 {
+        font-size: 1.8rem;
+    }
+    .btn-primary {
+        font-size: 0.9rem;
+        padding: 0.5rem 1rem;
+    }
+    .social-icons a {
+        font-size: 1.2rem;
+    }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (max-width: 768px) {
+    .carousel-caption h5 {
+        font-size: 2rem;
+    }
+    .carousel-caption p {
+        font-size: 1rem;
+    }
+    .logo a {
+        font-size: 1.5rem !important;
+    }
+    .nav-link {
+        padding: 0.5rem 0.8rem;
+    }
+    #about h2, #offers h3 {
+        font-size: 2.2rem;
+    }
+    .btn-primary {
+        font-size: 1rem;
+        padding: 0.6rem 1.2rem;
+    }
+    .social-icons a {
+        font-size: 1.5rem;
+    }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (max-width: 992px) {
+    .carousel-caption h5 {
+        font-size: 2.5rem;
+    }
+    .carousel-caption p {
+        font-size: 1.1rem;
+    }
+}
+
+
+
+/* Destination Details Modal Styling */
+.destination-detail-content {
+    padding: 20px;
+    text-align: right;
+}
+
+.destination-detail-content h4 {
+    color: #00bcd4; /* Neon blue */
+    font-family: 'Orbitron', sans-serif;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.destination-detail-content p {
+    color: #e0e0e0;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.destination-detail-content strong {
+    color: #00e5ff;
+}
+
+.destination-detail-content ul {
+    list-style-type: none;
+    padding-right: 0;
+    margin-bottom: 20px;
+}
+
+.destination-detail-content ul li {
+    background-color: #2a2a4a;
+    margin-bottom: 10px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    border-left: 3px solid #00bcd4;
+    color: #c0c0c0;
+}
+
+.destination-detail-image {
+    max-height: 300px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 25px !important;
+    border: 2px solid #00bcd4;
+    box-shadow: 0 0 15px rgba(0, 188, 212, 0.5);
+}
+
+
+
+
+/* Destination Details Modal Content Styling */
+.destination-detail-content {
+    padding: 20px;
+    text-align: right;
+}
+
+.destination-detail-content h4 {
+    color: #00bcd4; /* Neon blue for titles */
+    font-family: 'Orbitron', sans-serif;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.destination-detail-content .destination-detail-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px rgba(0, 188, 212, 0.5);
+    display: block; /* Center the image */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.destination-detail-content p {
+    color: #e0e0e0;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.destination-detail-content strong {
+    color: #00bcd4;
+}
+
+.destination-detail-content ul {
+    list-style-type: none;
+    padding-right: 0;
+    margin-bottom: 20px;
+}
+
+.destination-detail-content ul li {
+    background-color: #2a2a4a;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    border-right: 3px solid #00bcd4;
+    color: #c0c0c0;
+}
+
+/* Responsive adjustments for modal content */
+@media (max-width: 768px) {
+    .destination-detail-content {
+        padding: 15px;
+    }
+    .destination-detail-content h4 {
+        font-size: 1.5rem;
+    }
+    .destination-detail-content p {
+        font-size: 0.9rem;
+    }
+    .destination-detail-content ul li {
+        font-size: 0.9rem;
+    }
+}
+
+
